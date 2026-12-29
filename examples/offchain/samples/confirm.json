@@ -1,0 +1,20 @@
+{
+  "agentRegistry": "eip155:1329:0x0000000000000000000000000000000000008004",
+  "agentId": 22,
+  "clientAddress": "eip155:1329:0x2222222222222222222222222222222222222222",
+  "createdAt": "2026-12-09T00:00:00Z",
+  "value": 100,
+  "valueDecimals": 0,
+  "tag1": "funding-destination",
+  "tag2": "0xa06c3f26d5d8b6b4b005d8aa425f5d3fb0b7e98f1ecc26c4ae05c08986ca0a13",
+  "attestation": {
+    "checkedAt": "2026-12-09T00:00:00Z",
+    "expiresAt": "2026-12-16T00:00:00Z",
+    "method": "example-platform-api/v1",
+    "reason": "verified"
+  },
+  "fundingDestination": {
+    "account": "eip155:8453:0x1111111111111111111111111111111111111111",
+    "assets": ["eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"]
+  }
+}
