@@ -1,3 +1,5 @@
+[![Autonomous Company Tokens](images/og.png)](https://openact.so)
+
 # Autonomous Company Tokens
 
 *Sei Research*
